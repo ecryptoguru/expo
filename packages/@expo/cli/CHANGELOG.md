@@ -1,5 +1,11 @@
 # Changelog
 
+## 59.0.5
+
+### Patch Changes
+
+- Dismiss the Fast Refresh error screen when undoing a syntax error restores the previous code. ([#55733](https://github.com/expo/expo/pull/55733) by [@behenate](https://github.com/behenate))
+
 ## 59.0.4
 
 ### Patch Changes

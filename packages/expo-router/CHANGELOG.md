@@ -1,5 +1,11 @@
 # Changelog
 
+## 59.0.5
+
+### Patch Changes
+
+- Support `letterSpacing` in native stack header styles. `headerTitleStyle` (iOS and Android), `headerLargeTitleStyle` (iOS), `headerBackTitleStyle` (iOS), and the `labelStyle` of header items (iOS) pass it to `react-native-screens`. `Stack.Title` accepts it in `style` and `largeStyle`, and `Stack.Screen.BackButton` accepts it in `style`. Requires `react-native-screens` 4.31.0 or later. Earlier versions ignore it. ([#55754](https://github.com/expo/expo/pull/55754) by [@maxlapides](https://github.com/maxlapides))
+
 ## 59.0.4
 
 No changes in this release.
